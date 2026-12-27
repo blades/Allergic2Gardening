@@ -31,6 +31,9 @@ const htmlnanoOptions = {
   // CSS is already minified by csso in purifyCss; inline SVGs are hand-written.
   minifyCss: false,
   minifySvg: false,
+  // htmlnano 3.8's safe preset added these; keep </html> and the doctype as-is.
+  removeOptionalTags: false,
+  normalizeDoctype: false,
 };
 const postHtmlOptions = {
   sync: true,
